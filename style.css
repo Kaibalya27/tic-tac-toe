@@ -1,0 +1,37 @@
+*{
+    text-align: center;
+    margin: 0px;
+    justify-content: center;
+
+}
+body{
+    background-color: #548687;
+}
+.box {
+    width: 19vmin; 
+    height: 19vmin;
+    /* grid-row: 3; */
+    color: #b0413e;
+    border-radius: 1rem;
+    margin: 0;
+    font-size:xx-large;
+    /* flex-basis: 19vmin */
+}
+div{
+    width: 60vmin;
+    height: 60vmin;
+    margin: auto;
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 1vmin;
+    
+}
+#start{
+    width: 20vmin;
+    height: 5vmin;
+    color:darkred;
+    font-size: large;
+    border-radius: 30rem;
+}
